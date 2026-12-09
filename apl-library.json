@@ -1,20 +1,20 @@
 {
-  "name": "iteration_utilities",
-  "package": "iteration_utilities",
-  "version": "1.0.0",
-  "title": "مكتبة iteration_utilities — مكتبة iteration_utilities للغة APL للغة APL",
-  "description": "مكتبة iteration_utilities للغة APL. كلمات عربية للغة APL تلف حزمة iteration_utilities.",
-  "entry": "iteration_utilities_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iteration_utilities"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iteration_utilities"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iteration_utilities"
+ "name": "iteration_utilities",
+ "package": "iteration_utilities",
+ "version": "1.0.0",
+ "title": "مكتبة iteration_utilities للغة APL",
+ "description": "مكتبة iteration_utilities للغة APL. كلمات عربية للغة APL تلف حزمة iteration_utilities.",
+ "entry": "iteration_utilities_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iteration_utilities"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iteration_utilities"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iteration_utilities"
 }
