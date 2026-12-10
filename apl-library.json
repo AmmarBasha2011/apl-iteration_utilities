@@ -3,7 +3,7 @@
  "package": "iteration_utilities",
  "version": "1.0.0",
  "title": "مكتبة iteration_utilities للغة APL",
- "description": "مكتبة iteration_utilities للغة APL. كلمات عربية للغة APL تلف حزمة iteration_utilities.",
+ "description": "أدوات للمكرّرات والمولّدات بأسماء عربية: تطبيق الدوال والانتقاء والتجزئة.",
  "entry": "iteration_utilities_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
